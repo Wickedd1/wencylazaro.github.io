@@ -38,10 +38,7 @@ const PORTFOLIO_CONTENT = {
         { name: "ReactJS", icon: "⚛️" },
         { name: "Tailwind CSS", icon: "🎨" },
         { name: "NodeJS", icon: "🟢" },
-        { name: "ExpressJS", icon: "🚂" },
-        { name: "MongoDB", icon: "🍃" },
         { name: "MySQL", icon: "🐬" },
-        { name: "Git", icon: "📦" },
         { name: "GitHub", icon: "🐙" },
     ],
     
@@ -55,35 +52,35 @@ const PORTFOLIO_CONTENT = {
             liveUrl: "https://wickedd1.github.io/Scheduler/"
         },
         {
-            title: "Tylers Services Website",
+            title: "Coming Soon!!!",
             category: "Website",
             image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop",
             color: "#F59E0B",
             liveUrl: "https://yourusername.github.io/tylers-services-website"
         },
         {
-            title: "UNILAD DU Support System",
+            title: "Coming Soon!!!",
             category: "Full Stack Application",
             image: "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=400&fit=crop",
             color: "#6366F1",
             liveUrl: "https://yourusername.github.io/unilad-du-support"
         },
         {
-            title: "JoyAmil Bulk SMS Platform",
+            title: "Coming Soon!!!",
             category: "Dashboard Platform",
             image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
             color: "#7C3AED",
             liveUrl: "https://yourusername.github.io/joyamil-sms"
         },
         {
-            title: "FlexFlow Cloud Manager",
+            title: "Coming Soon!!!",
             category: "SaaS Platform",
             image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&h=400&fit=crop",
             color: "#8B5CF6",
             liveUrl: "https://yourusername.github.io/flexflow-cloud-manager"
         },
         {
-            title: "Tylers HRM Platform",
+            title: "Coming Soon!!!",
             category: "Organization Platform",
             image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&h=400&fit=crop",
             color: "#EA580C",
